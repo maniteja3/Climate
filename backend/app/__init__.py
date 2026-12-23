@@ -1,0 +1,1 @@
+"""ClimateExtremeAI backend package."""
